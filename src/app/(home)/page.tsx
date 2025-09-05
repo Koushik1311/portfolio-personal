@@ -1,13 +1,9 @@
-import { Playfair_Display } from "next/font/google";
-import Link from "next/link";
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-});
+import LatestWork from "@/components/sectiones/LatestWork";
+import { playfair } from "@/lib/utils";
 
 export default function HomePage() {
   return (
-    <main className="text-center">
+    <main className="text-center pb-10">
       {/* Hero Section */}
       <section className="h-screen flex flex-col items-center justify-center gap-4">
         <div>
@@ -32,20 +28,7 @@ export default function HomePage() {
       </section>
 
       {/* Latest Work Section */}
-      <section className="">
-        <div className="flex items-center justify-between max-w-4xl mx-auto px-9">
-          <h2 className={`${playfair.className} text-2xl lg:text-3xl`}>
-            Latest Work
-          </h2>
-          <div className="flex-1 border-t-2 border-gray-300 mx-4" />
-          <Link
-            href={"/projects"}
-            className="hover:text-gray-800 transition-colors font-medium"
-          >
-            See all
-          </Link>
-        </div>
-      </section>
+      <LatestWork />
 
       {/* Experience Section */}
 
