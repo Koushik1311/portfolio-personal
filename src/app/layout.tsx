@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/layouts/Nav";
 import ThemeProvider from "./providers/ThemeProvider";
+import ThemeToggle from "@/components/ui/ThemeToggle";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,6 +36,9 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <div className="fixed top-0 left-0 w-full h-2 animate-gradient-x">
+            <ThemeToggle />
+          </div>
           <Nav />
           {children}
         </ThemeProvider>

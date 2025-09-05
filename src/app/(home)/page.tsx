@@ -8,6 +8,7 @@ const playfair = Playfair_Display({
 export default function HomePage() {
   return (
     <main className="text-center">
+      {/* Hero Section */}
       <section className="h-screen flex flex-col items-center justify-center gap-4">
         <div>
           <div className={`${playfair.className} text-4xl lg:text-7xl`}>
@@ -30,6 +31,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Latest Work Section */}
       <section className="">
         <div className="flex items-center justify-between max-w-4xl mx-auto px-9">
           <h2 className={`${playfair.className} text-2xl lg:text-3xl`}>
@@ -44,6 +46,12 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+
+      {/* Experience Section */}
+
+      {/* Skills Section */}
+
+      {/* Contact Section */}
     </main>
   );
 }
