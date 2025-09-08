@@ -1,3 +1,4 @@
+import Experience from "@/components/sectiones/Experience";
 import Hero from "@/components/sectiones/Hero";
 import LatestWork from "@/components/sectiones/LatestWork";
 
@@ -11,6 +12,7 @@ export default function HomePage() {
       <LatestWork />
 
       {/* Experience Section */}
+      <Experience />
 
       {/* Skills Section */}
 
