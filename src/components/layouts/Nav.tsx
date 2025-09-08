@@ -49,7 +49,7 @@ export default function Nav() {
   const pathname = usePathname();
 
   return (
-    <div className="fixed top-6 left-1/2 -translate-x-1/2 px-4">
+    <div className="fixed top-6 left-1/2 -translate-x-1/2 px-4 z-50">
       <nav className="bg-white/3 backdrop-blur-xl border dark:border-white/10 rounded-full p-2 flex items-center justify-center gap-2">
         {navLinks.map((link) => (
           <Link
@@ -57,7 +57,7 @@ export default function Nav() {
             href={link.link}
             className={cn(
               "w-12 h-12 rounded-full p-3 flex items-center justify-center hover:bg-white/10 transition-colors",
-              pathname === link.link ? "border" : null,
+              pathname === link.link ? "border" : null
             )}
           >
             <link.icon size={24} />
